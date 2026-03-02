@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "RpCQGphsW0U=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\wandj\\source\\repos\\AddressManagementAPI\\src\\AddressApi.Api\\AddressApi.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\wandj\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "C:\\Users\\wandj\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
